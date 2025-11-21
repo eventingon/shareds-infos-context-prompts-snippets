@@ -1,0 +1,30 @@
+{
+  "name": "shareds-infos-context-prompts-snippets",
+  "version": "1.0.0",
+  "description": "Context Cache Strategy - Reduce AI token costs by 30-40%",
+  "main": "src/context-cache.ts",
+  "scripts": {
+    "cache:prep": "ts-node scripts/prepare-context.ts",
+    "cache:list": "ts-node src/context-cache.ts list",
+    "cache:get": "ts-node src/context-cache.ts get",
+    "cache:stats": "ts-node src/context-cache.ts stats",
+    "cache:clean": "ts-node src/context-cache.ts clean",
+    "cache:invalidate": "ts-node src/context-cache.ts invalidate",
+    "cmd": "ts-node scripts/process-command.ts"
+  },
+  "keywords": [
+    "ai",
+    "context-cache",
+    "token-optimization",
+    "productivity",
+    "development-tools"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  }
+}
+

@@ -1,0 +1,142 @@
+{
+  "README Analysis": {
+    "prefix": "ready",
+    "body": [
+      "Act as ${1:specialist} analyzing the implementation of: ${2:feature}",
+      "",
+      "Context:",
+      "- ${3:detailed_context}",
+      "",
+      "Required analysis:",
+      "1. Architecture: Verify adherence to patterns",
+      "2. Dependencies: Identify necessary dependencies",
+      "3. Validations: Define scripts and tests",
+      "4. Risks: Identify possible problems",
+      "",
+      "Use cached context if available (${4:context_id})."
+    ],
+    "description": "READY analysis before implementing"
+  },
+  "Backend Implementation": {
+    "prefix": "impl-backend",
+    "body": [
+      "Act as Backend specialist implementing: ${1:feature}",
+      "",
+      "Requirements:",
+      "- ${2:requirements}",
+      "",
+      "Patterns to follow:",
+      "- Clean Architecture",
+      "- Repository Pattern",
+      "- Service Layer",
+      "",
+      "Cached context: ${3:context_id}"
+    ],
+    "description": "Backend Implementation"
+  },
+  "Frontend Implementation": {
+    "prefix": "impl-frontend",
+    "body": [
+      "Act as Frontend specialist implementing: ${1:feature}",
+      "",
+      "Requirements:",
+      "- ${2:requirements}",
+      "",
+      "Patterns to follow:",
+      "- Component-based architecture",
+      "- State management: ${3:redux|context|zustand}",
+      "- Responsive design",
+      "",
+      "Cached context: ${4:context_id}"
+    ],
+    "description": "Frontend Implementation"
+  },
+  "Mobile Implementation": {
+    "prefix": "impl-mobile",
+    "body": [
+      "Act as Mobile specialist implementing: ${1:feature}",
+      "",
+      "Requirements:",
+      "- ${2:requirements}",
+      "",
+      "Patterns to follow:",
+      "- Clean Architecture",
+      "- State Management: ${3:riverpod|bloc|getx}",
+      "- Offline-first when possible",
+      "",
+      "Cached context: ${4:context_id}"
+    ],
+    "description": "Mobile Implementation"
+  },
+  "Final Validation": {
+    "prefix": "done",
+    "body": [
+      "Validate the implementation of: ${1:feature}",
+      "",
+      "Checklist:",
+      "- [ ] Unit tests passing",
+      "- [ ] Integration tests passing",
+      "- [ ] Documentation updated",
+      "- [ ] Linting without errors",
+      "- [ ] Adequate performance",
+      "",
+      "Context: ${2:context_id}"
+    ],
+    "description": "Final DONE validation"
+  },
+  "Database Specialist": {
+    "prefix": "spec-database",
+    "body": [
+      "Act as Database specialist for: ${1:task}",
+      "",
+      "Context:",
+      "- ${2:context}",
+      "",
+      "Considerations:",
+      "- Schema design",
+      "- Indexes and performance",
+      "- Migrations",
+      "- Data integrity",
+      "",
+      "Cached context: ${3:context_id}"
+    ],
+    "description": "Database Specialist"
+  },
+  "API Specialist": {
+    "prefix": "spec-api",
+    "body": [
+      "Act as API specialist for: ${1:task}",
+      "",
+      "Context:",
+      "- ${2:context}",
+      "",
+      "Considerations:",
+      "- RESTful design",
+      "- Error handling",
+      "- Authentication/Authorization",
+      "- Rate limiting",
+      "",
+      "Cached context: ${3:context_id}"
+    ],
+    "description": "API Specialist"
+  },
+  "Security Specialist": {
+    "prefix": "spec-security",
+    "body": [
+      "Act as Security specialist for: ${1:task}",
+      "",
+      "Context:",
+      "- ${2:context}",
+      "",
+      "Considerations:",
+      "- Authentication",
+      "- Authorization",
+      "- Data encryption",
+      "- Input validation",
+      "",
+      "Cached context: ${3:context_id}"
+    ],
+    "description": "Security Specialist"
+  }
+}
+
